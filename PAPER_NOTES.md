@@ -1,5 +1,7 @@
 # Denis Zorin — continuous element validity
 
+Historical intake notes. The subsequent native source study is recorded in FINDINGS.md, with failed controls and amendments preserved.
+
 Paper: Federico Sichetti, Zizhou Huang, Marco Attene, Denis Zorin, Enrico Puppo and Daniele Panozzo, *High-Order Continuous Geometrical Validity*, ACM Transactions on Graphics, 2025. The source README links DOI10.1145/3745763. The acquired 19-page author PDF has placeholder DOI/volume metadata, so its front matter must not be treated as final bibliographic metadata.
 
 Author PDF: https://huangzizhou.github.io/assets/img/research/jacobian/positive_jacobian.pdf
