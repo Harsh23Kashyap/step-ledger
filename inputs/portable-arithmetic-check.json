@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "exact_fraction_cases": 10236,
+  "rounding_mode_restored": true,
+  "seed": 20261212,
+  "scope": "Finite deterministic arithmetic test, not a proof for all IEEE754 inputs."
+}

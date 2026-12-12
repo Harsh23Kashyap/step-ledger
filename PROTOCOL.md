@@ -1,6 +1,6 @@
 # Prospective global time-step ordering diagnostic
 
-This protocol precedes every execution of the validator on our controls or selected benchmark queries. Source-paper results and examples were read; this is not a claim of blindness to published outcomes.
+The initial version preceded every validator execution. This amended version follows the preserved three-control failure and arithmetic-only verification in AMENDMENT_01.md, and still precedes every selected source-query execution. Source-paper results and examples were read; this is not a claim of blindness to published outcomes.
 
 ## Question and scope
 
@@ -12,9 +12,9 @@ Group each file's hash-ordered selection into16 authored blocks of16 queries:224
 
 ## Adapted kernel and failure bounds
 
-The original README targets x86/Linux/GCC. We use macOS arm64/Clang, scalar nextafter interval arithmetic, C++20, -O2, -fno-fast-math, -ffp-contract=off, one serial process, existing GMP. Record compiler/Python/library/binary versions and hashes.
+The original README targets x86/Linux/GCC. We use macOS arm64/Clang, our explicit portable directed-rounding interval arithmetic, C++20, -O2, -fno-fast-math, -frounding-math, -ffp-contract=off, one serial process, existing GMP. Record compiler/Python/library/binary versions and hashes.
 
-Four overlay files leave the acquired checkout unchanged: scalar-left interval overloads delegate to existing arithmetic; a pragma-following brace moves to its own line for serial compilation; the single-element dynamic API is exposed; Info records queue pops; both static/dynamic paths stop conservatively/undecided on queue size above100000 or200000visited domains. This resource guard is our addition. It is not the original implementation unchanged. The original depth cap7 and dynamic precision0.01 are fixed. All ordering methods use precisely the same adapted kernel and caps. No unbounded or non-robust floating-point mode is used.
+Four overlay files leave the acquired checkout unchanged: the scalar interval layer uses explicit directed rounding and restores the caller mode; a pragma-following brace moves to its own line for serial compilation; the single-element dynamic API is exposed; Info records queue pops; both static/dynamic paths stop conservatively/undecided on queue size above100000 or200000visited domains. This resource guard is our addition. It is not the original implementation unchanged. The original depth cap7 and dynamic precision0.01 are fixed. All ordering methods use precisely the same adapted kernel and caps. No unbounded or non-robust floating-point mode is used.
 
 First perform a static initial-validity check on every query. Preserve invalid/undecided/error dispositions. Only confirmed-initial-valid records enter dynamic comparisons. A batch with no eligible records is excluded from cost comparison and counted explicitly. Resource/depth/no-split statuses remain separate from completed/target-accuracy statuses. The dynamic conservative lower cutoff can remain useful without resolving an inversion time to requested precision. Do not call a depth/budget cutoff a precise root.
 
