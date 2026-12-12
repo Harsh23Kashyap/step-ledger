@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "source_records": 3584,
+  "analytic_controls": 47,
+  "unresolved_controls": 8,
+  "authored_batches": 224,
+  "method_batches": 672,
+  "references_replayed": 3542,
+  "limits": "Reference replay reuses the adapted kernel; batch arithmetic and analytic control oracles are independently checked. This is not a formal proof of the port or a full simulator reproduction."
+}

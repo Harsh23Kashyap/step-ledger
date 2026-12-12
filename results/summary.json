@@ -1,0 +1,126 @@
+{
+  "source_count": 3584,
+  "initial_confirmed": 3542,
+  "initial_unconfirmed": 42,
+  "planned_batches": 224,
+  "eligible_batches": 224,
+  "empty_batches": 0,
+  "methods": {
+    "original": {
+      "visited": 11532,
+      "kernel_ns": 93746019,
+      "feature_ns": 0,
+      "sort_ns": 925693,
+      "accounted_ns": 94671712
+    },
+    "constant": {
+      "visited": 11310,
+      "kernel_ns": 83603158,
+      "feature_ns": 17960437,
+      "sort_ns": 1195660,
+      "accounted_ns": 102759255
+    },
+    "boundary": {
+      "visited": 9961,
+      "kernel_ns": 80041988,
+      "feature_ns": 37354641,
+      "sort_ns": 928268,
+      "accounted_ns": 118324897
+    }
+  },
+  "primary_relative_work_change": -0.11927497789566754,
+  "paired_boundary_wins": 84,
+  "paired_boundary_losses": 6,
+  "paired_ties": 134,
+  "control_status_counts": {
+    "1": 22,
+    "2": 17,
+    "4": 3,
+    "6": 5
+  },
+  "zero_global_cutoff_batches": 0,
+  "reference_status_counts": {
+    "1": 2835,
+    "2": 706,
+    "4": 1
+  },
+  "by_file_queue_pops": {
+    "meshes/armadillo/p1.hdf5": {
+      "original": 396,
+      "constant": 390,
+      "boundary": 367
+    },
+    "meshes/armadillo/p2.hdf5": {
+      "original": 869,
+      "constant": 877,
+      "boundary": 834
+    },
+    "meshes/armadillo/p3.hdf5": {
+      "original": 1433,
+      "constant": 1141,
+      "boundary": 1064
+    },
+    "meshes/bar2d/p1.hdf5": {
+      "original": 1445,
+      "constant": 1227,
+      "boundary": 1051
+    },
+    "meshes/bar2d/p2.hdf5": {
+      "original": 1083,
+      "constant": 1280,
+      "boundary": 1083
+    },
+    "meshes/bar3d/hex.hdf5": {
+      "original": 1317,
+      "constant": 1376,
+      "boundary": 953
+    },
+    "meshes/bar3d/prism.hdf5": {
+      "original": 837,
+      "constant": 816,
+      "boundary": 754
+    },
+    "meshes/bunny/p1.hdf5": {
+      "original": 272,
+      "constant": 272,
+      "boundary": 272
+    },
+    "meshes/bunny/p2.hdf5": {
+      "original": 561,
+      "constant": 551,
+      "boundary": 551
+    },
+    "meshes/bunny/p3.hdf5": {
+      "original": 865,
+      "constant": 856,
+      "boundary": 856
+    },
+    "meshes/kangaroo/p1.hdf5": {
+      "original": 612,
+      "constant": 639,
+      "boundary": 536
+    },
+    "meshes/kangaroo/p2.hdf5": {
+      "original": 587,
+      "constant": 616,
+      "boundary": 529
+    },
+    "meshes/kangaroo/p3.hdf5": {
+      "original": 626,
+      "constant": 627,
+      "boundary": 563
+    },
+    "meshes/kangaroo/p4.hdf5": {
+      "original": 629,
+      "constant": 642,
+      "boundary": 548
+    }
+  },
+  "limits": [
+    "Authored batches of filtered released queries, not original simultaneous simulation timesteps.",
+    "Scalar ARM adaptation; reference replay reuses this kernel.",
+    "No full simulator or original hardware timing reproduction.",
+    "Queue-work and feature/kernel/sort accounting are not end-to-end wall time.",
+    "No independent population inference or tuned ranking."
+  ]
+}
