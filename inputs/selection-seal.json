@@ -1,0 +1,7 @@
+{
+  "cohort_manifest_sha256": "98b43ec12875810ca6a26e2d755c518c0722fc2a5987ed6e786796d09d1b2ea8",
+  "private_coordinate_file_sha256": "e907ea5a73cc1e57e4cbdf9f1dc83a8b7c5374b079897c132d3f7114bd326234",
+  "selection_code_sha256": "21a6dd1efe8a25ca8c1043470b780da41865c3d9e0776df9fb96c3fe0ff72bfd",
+  "not_full_experiment_freeze": true,
+  "solver_outcomes_inspected": false
+}
