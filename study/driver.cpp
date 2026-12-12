@@ -3,6 +3,7 @@
 #include <cmath>
 #include <string>
 #include <chrono>
+#include <cfenv>
 using namespace element_validity;
 
 template<uint n,uint s,uint p>
@@ -21,6 +22,9 @@ void process(int mode, double cutoff, const std::vector<double>& cp) {
   auto start=std::chrono::steady_clock::now();
   double lower=dynamic.maxTimeStepElement(cp,&hierarchy,&upper,cutoff,&info);
   std::cout << lower << ' ' << upper << ' ' << info.visited << ' ' << static_cast<int>(info.status) << ' ' << info.spaceDepth << ' ' << info.timeDepth << ' ' << std::chrono::duration_cast<std::chrono::nanoseconds>(std::chrono::steady_clock::now()-start).count() << std::endl;return;
+ }
+ if(mode==3){
+  std::cout<<std::hexfloat;for(double x:cp)std::cout<<x<<' ';std::cout<<std::defaultfloat<<std::endl;return;
  }
  if(mode==2){
   std::vector<Interval> lag(nControlJacobian(n,s,p,true)),b;
@@ -42,9 +46,12 @@ void process(int mode, double cutoff, const std::vector<double>& cp) {
 int main(){
  std::cout<<std::setprecision(17);
  int mode;uint n,s,p;double cutoff;
- while(std::cin>>mode>>n>>s>>p>>cutoff){
+ while(true){
+  const int previous=std::fegetround();std::fesetround(FE_TONEAREST);
+  if(!(std::cin>>mode>>n>>s>>p>>cutoff)){std::fesetround(previous);break;}
   const uint width=2*n*nControlGeoMap(n,s,p);std::vector<double> cp(width);
   for(double& x:cp){if(!(std::cin>>x)||!std::isfinite(x))return 2;}
+  std::fesetround(previous);
   #define HANDLE(N,S,P) if(n==N&&s==S&&p==P)process<N,S,P>(mode,cutoff,cp)
   HANDLE(2,2,1);else HANDLE(2,2,2);else HANDLE(2,2,3);else HANDLE(2,2,4);
   else HANDLE(2,1,1);else HANDLE(2,1,2);

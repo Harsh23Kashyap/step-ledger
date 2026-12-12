@@ -1,0 +1,590 @@
+[
+  {
+    "member": "meshes/armadillo/p1.hdf5",
+    "sha256": "a2e8fc8e7dd4ff2ea6ba7eed71932f0090e16f1515dea3408702d7d8f14b57a4",
+    "bytes": 96803998,
+    "datasets": {
+      "Dimension": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      },
+      "Nodes": {
+        "shape": [
+          2639280
+        ],
+        "dtype": "object"
+      },
+      "NumberOfHighOrderNodes": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      },
+      "NumberOfSimplices": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      }
+    },
+    "metadata": {
+      "Dimension": [
+        3
+      ],
+      "NumberOfHighOrderNodes": [
+        4
+      ],
+      "NumberOfSimplices": [
+        54985
+      ]
+    }
+  },
+  {
+    "member": "meshes/armadillo/p2.hdf5",
+    "sha256": "08504673444924fc09274533a46e27bcac20b75398f3e0055d55db400f80f9ec",
+    "bytes": 243188159,
+    "datasets": {
+      "Dimension": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      },
+      "Nodes": {
+        "shape": [
+          6598200
+        ],
+        "dtype": "object"
+      },
+      "NumberOfHighOrderNodes": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      },
+      "NumberOfSimplices": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      }
+    },
+    "metadata": {
+      "Dimension": [
+        3
+      ],
+      "NumberOfHighOrderNodes": [
+        10
+      ],
+      "NumberOfSimplices": [
+        54985
+      ]
+    }
+  },
+  {
+    "member": "meshes/armadillo/p3.hdf5",
+    "sha256": "e581f67ddbf8a4a1bf0f61a1d6a54232a88acf9c28814ef32d04a4ebc4d092ff",
+    "bytes": 489861876,
+    "datasets": {
+      "Dimension": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      },
+      "Nodes": {
+        "shape": [
+          13196400
+        ],
+        "dtype": "object"
+      },
+      "NumberOfHighOrderNodes": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      },
+      "NumberOfSimplices": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      }
+    },
+    "metadata": {
+      "Dimension": [
+        3
+      ],
+      "NumberOfHighOrderNodes": [
+        20
+      ],
+      "NumberOfSimplices": [
+        54985
+      ]
+    }
+  },
+  {
+    "member": "meshes/bar2d/p1.hdf5",
+    "sha256": "f835fd21fe967be7945710b2a8c33acfb83fed077bc21688d647c1ae51e6211c",
+    "bytes": 173966336,
+    "datasets": {
+      "Dimension": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      },
+      "Nodes": {
+        "shape": [
+          3624640
+        ],
+        "dtype": "object"
+      },
+      "NumberOfHighOrderNodes": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      },
+      "NumberOfSimplices": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      }
+    },
+    "metadata": {
+      "Dimension": [
+        2
+      ],
+      "NumberOfHighOrderNodes": [
+        4
+      ],
+      "NumberOfSimplices": [
+        113270
+      ]
+    }
+  },
+  {
+    "member": "meshes/bar2d/p2.hdf5",
+    "sha256": "1a4e339a22eeae1ed478fb5b2c0c98afad51b8ed106fb8494c830ab36d19bbcc",
+    "bytes": 318331776,
+    "datasets": {
+      "Dimension": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      },
+      "Nodes": {
+        "shape": [
+          6618168
+        ],
+        "dtype": "object"
+      },
+      "NumberOfHighOrderNodes": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      },
+      "NumberOfSimplices": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      }
+    },
+    "metadata": {
+      "Dimension": [
+        2
+      ],
+      "NumberOfHighOrderNodes": [
+        9
+      ],
+      "NumberOfSimplices": [
+        91919
+      ]
+    }
+  },
+  {
+    "member": "meshes/bar3d/hex.hdf5",
+    "sha256": "72304675744c453301c46e801ec97996774044523d2fb126e69c656db5cf64ac",
+    "bytes": 288467968,
+    "datasets": {
+      "Dimension": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      },
+      "Nodes": {
+        "shape": [
+          5835072
+        ],
+        "dtype": "object"
+      },
+      "NumberOfHighOrderNodes": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      },
+      "NumberOfSimplices": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      }
+    },
+    "metadata": {
+      "Dimension": [
+        3
+      ],
+      "NumberOfHighOrderNodes": [
+        8
+      ],
+      "NumberOfSimplices": [
+        60782
+      ]
+    }
+  },
+  {
+    "member": "meshes/bar3d/prism.hdf5",
+    "sha256": "bdf85177259857ca1543b8095d972efbfae6f9e6bfa2cdd2e59b57aa80af249d",
+    "bytes": 295490176,
+    "datasets": {
+      "Dimension": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      },
+      "Nodes": {
+        "shape": [
+          5936040
+        ],
+        "dtype": "object"
+      },
+      "NumberOfHighOrderNodes": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      },
+      "NumberOfSimplices": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      }
+    },
+    "metadata": {
+      "Dimension": [
+        3
+      ],
+      "NumberOfHighOrderNodes": [
+        6
+      ],
+      "NumberOfSimplices": [
+        82445
+      ]
+    }
+  },
+  {
+    "member": "meshes/bunny/p1.hdf5",
+    "sha256": "e4c5bde6b083e03b4709ba29a18886b88d90225014d0120e246ffc71a92346e3",
+    "bytes": 48046080,
+    "datasets": {
+      "Dimension": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      },
+      "Nodes": {
+        "shape": [
+          950400
+        ],
+        "dtype": "object"
+      },
+      "NumberOfHighOrderNodes": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      },
+      "NumberOfSimplices": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      }
+    },
+    "metadata": {
+      "Dimension": [
+        3
+      ],
+      "NumberOfHighOrderNodes": [
+        4
+      ],
+      "NumberOfSimplices": [
+        19800
+      ]
+    }
+  },
+  {
+    "member": "meshes/bunny/p2.hdf5",
+    "sha256": "b1ceebf21c8d614dd8c7e8da625e8b5ebd05c6501675e02a6de28bcbe40b5ac2",
+    "bytes": 120597504,
+    "datasets": {
+      "Dimension": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      },
+      "Nodes": {
+        "shape": [
+          2376000
+        ],
+        "dtype": "object"
+      },
+      "NumberOfHighOrderNodes": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      },
+      "NumberOfSimplices": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      }
+    },
+    "metadata": {
+      "Dimension": [
+        3
+      ],
+      "NumberOfHighOrderNodes": [
+        10
+      ],
+      "NumberOfSimplices": [
+        19800
+      ]
+    }
+  },
+  {
+    "member": "meshes/bunny/p3.hdf5",
+    "sha256": "dc66d0866ff32a909e2a3d6de08be7c58d26aa933670722dfb71bd278c96d4a1",
+    "bytes": 242106368,
+    "datasets": {
+      "Dimension": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      },
+      "Nodes": {
+        "shape": [
+          4752000
+        ],
+        "dtype": "object"
+      },
+      "NumberOfHighOrderNodes": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      },
+      "NumberOfSimplices": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      }
+    },
+    "metadata": {
+      "Dimension": [
+        3
+      ],
+      "NumberOfHighOrderNodes": [
+        20
+      ],
+      "NumberOfSimplices": [
+        19800
+      ]
+    }
+  },
+  {
+    "member": "meshes/kangaroo/p1.hdf5",
+    "sha256": "d6a2ab4b39f9ecf27f1ceb38603ead583454459582b83b522e70a0d054714c17",
+    "bytes": 152814769,
+    "datasets": {
+      "Dimension": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      },
+      "Nodes": {
+        "shape": [
+          4147200
+        ],
+        "dtype": "object"
+      },
+      "NumberOfHighOrderNodes": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      },
+      "NumberOfSimplices": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      }
+    },
+    "metadata": {
+      "Dimension": [
+        2
+      ],
+      "NumberOfHighOrderNodes": [
+        3
+      ],
+      "NumberOfSimplices": [
+        172800
+      ]
+    }
+  },
+  {
+    "member": "meshes/kangaroo/p2.hdf5",
+    "sha256": "062708db92a932d10d06155a14cd290d45ce07985b9caa787a809528f2a68f55",
+    "bytes": 305925175,
+    "datasets": {
+      "Dimension": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      },
+      "Nodes": {
+        "shape": [
+          8294400
+        ],
+        "dtype": "object"
+      },
+      "NumberOfHighOrderNodes": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      },
+      "NumberOfSimplices": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      }
+    },
+    "metadata": {
+      "Dimension": [
+        2
+      ],
+      "NumberOfHighOrderNodes": [
+        6
+      ],
+      "NumberOfSimplices": [
+        172800
+      ]
+    }
+  },
+  {
+    "member": "meshes/kangaroo/p3.hdf5",
+    "sha256": "bba7b234139c45179f58c7ea9a74de1298ef9d0de1c4716a0f0fc7dfa0d24e67",
+    "bytes": 509989133,
+    "datasets": {
+      "Dimension": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      },
+      "Nodes": {
+        "shape": [
+          13824000
+        ],
+        "dtype": "object"
+      },
+      "NumberOfHighOrderNodes": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      },
+      "NumberOfSimplices": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      }
+    },
+    "metadata": {
+      "Dimension": [
+        2
+      ],
+      "NumberOfHighOrderNodes": [
+        10
+      ],
+      "NumberOfSimplices": [
+        172800
+      ]
+    }
+  },
+  {
+    "member": "meshes/kangaroo/p4.hdf5",
+    "sha256": "e64f3d09ae31dd9313c60e36eb4adc811ca948539ed08b0c30df6d03e99395fd",
+    "bytes": 765284079,
+    "datasets": {
+      "Dimension": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      },
+      "Nodes": {
+        "shape": [
+          20736000
+        ],
+        "dtype": "object"
+      },
+      "NumberOfHighOrderNodes": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      },
+      "NumberOfSimplices": {
+        "shape": [
+          1
+        ],
+        "dtype": "int64"
+      }
+    },
+    "metadata": {
+      "Dimension": [
+        2
+      ],
+      "NumberOfHighOrderNodes": [
+        15
+      ],
+      "NumberOfSimplices": [
+        172800
+      ]
+    }
+  }
+]

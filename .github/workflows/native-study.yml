@@ -1,0 +1,51 @@
+name: Frozen x86 query-ordering study
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: step-ledger-first-native-study
+  cancel-in-progress: false
+jobs:
+  study:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install numerical build dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y g++ libgmp-dev
+          python -m pip install h5py==3.15.1 numpy==1.26.4
+      - name: Acquire and verify pinned references
+        run: |
+          python study/acquire_native.py
+          python study/prepare_cohort.py
+      - name: Prepare native source overlay
+        run: python study/prepare_native.py
+      - name: Compile all eleven families
+        run: python study/build_native.py > sources/native-build-stdout.txt 2> sources/native-build-stderr.txt
+      - name: Execute frozen controls and source study once
+        env:
+          STUDY_NATIVE_ENV: '1'
+        run: python study/runner.py > sources/native-first-run-stdout.txt 2> sources/native-first-run-stderr.txt
+      - name: Independently audit and replay saved references
+        run: |
+          python study/check.py > sources/native-independent-check-stdout.txt 2> sources/native-independent-check-stderr.txt
+          python study/analyze.py > sources/native-analysis-stdout.txt
+      - name: Retain first evidence even on failure
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: step-ledger-first-native-${{ github.run_id }}-${{ github.run_attempt }}
+          retention-days: 90
+          path: |
+            results/
+            sources/NATIVE_EXECUTION.json
+            sources/native-overlay-manifest.json
+            sources/*stdout.txt
+            sources/*stderr.txt
+          if-no-files-found: error

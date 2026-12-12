@@ -1,5 +1,5 @@
 """First registered query-ordering run; saved outputs are never overwritten."""
-import hashlib,json,math,selectors,subprocess,time
+import hashlib,json,math,selectors,subprocess,time,os
 from collections import defaultdict
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
@@ -19,6 +19,7 @@ class Driver:
   line=self.process.stdout.readline()
   if not line:raise RuntimeError('Driver exited before response; see saved stderr')
   values=line.split()
+  if mode==3:return [float.fromhex(x) for x in values]
   if mode==0:
    assert len(values)==3;return {'validity':int(values[0]),'visited':int(values[1]),'status':int(values[2])}
   if mode==1:
@@ -35,7 +36,7 @@ class Driver:
   self.selector.close();self.error.close()
 
 def check_freeze():
- for name,expected in json.loads((ROOT/'EXECUTION_BINDING.json').read_text())['files'].items():assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==expected,name
+ for name,expected in json.loads((ROOT/('sources/NATIVE_EXECUTION.json' if os.getenv('STUDY_NATIVE_ENV')=='1' else 'EXECUTION_BINDING.json')).read_text())['files'].items():assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==expected,name
  for name,expected in json.loads((ROOT/'FREEZE.json').read_text()).items():assert hashlib.sha256((ROOT/name).read_bytes()).hexdigest()==expected,name
 
 if __name__=='__main__':
@@ -57,7 +58,7 @@ if __name__=='__main__':
       assert reference['upper_or_sentinel']>=root-1e-12 and reference['upper_or_sentinel']-reference['lower']<.01,case['id']
      else:assert reference['status'] in [4,5,6],case['id']
    for case in json.loads((ROOT/'sources/cohort-private.json').read_text()):
-    signature=family(case);cp=case['control_coordinates'];initial=driver.call(0,signature,cp)
+    signature=family(case);cp=case['control_coordinates'];assert driver.call(3,signature,cp)==cp,case['id'];initial=driver.call(0,signature,cp)
     record={'kind':'source','id':case['id'],'initial':initial}
     if initial['validity']==0:
      reference=driver.call(1,signature,cp);score=driver.call(2,signature,cp)
