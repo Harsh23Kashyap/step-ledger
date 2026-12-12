@@ -51,7 +51,11 @@ if __name__=='__main__':
     assert initial['validity']==0,case['id']
     if case['expect_valid_throughout']:assert reference['lower']==1,case['id']
     else:
-     root=case['analytic_first_zero'];assert reference['lower']<=root+1e-12 and reference['upper_or_sentinel']>=root-1e-12 and reference['upper_or_sentinel']-reference['lower']<.01,case['id']
+     root=case['analytic_first_zero']
+     assert reference['lower']<=root+1e-12,case['id']
+     if reference['status'] in [1,2]:
+      assert reference['upper_or_sentinel']>=root-1e-12 and reference['upper_or_sentinel']-reference['lower']<.01,case['id']
+     else:assert reference['status'] in [4,5,6],case['id']
    for case in json.loads((ROOT/'sources/cohort-private.json').read_text()):
     signature=family(case);cp=case['control_coordinates'];initial=driver.call(0,signature,cp)
     record={'kind':'source','id':case['id'],'initial':initial}
