@@ -1,0 +1,12 @@
+{
+  "files": {
+    "sources/driver": "1e9d35bda9a702794d17c643aa716a2066d6c5110fa44b1d87c662832dd7f867",
+    "sources/cohort-private.json": "e907ea5a73cc1e57e4cbdf9f1dc83a8b7c5374b079897c132d3f7114bd326234",
+    "sources/portable-overlay-hashes.json": "6f64f0440da44732d2d545dc4acec5ab3e07e13193e75664e725f75ba60ade22"
+  },
+  "source_commit": "56d8cf8ac14e27cd10a1621692bdfa8be9c4d878",
+  "platform": "macOS-26.6-arm64-arm-64bit-Mach-O",
+  "python": "3.14.7",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)\nTarget: arm64-apple-darwin25.6.0\nThread model: posix\nInstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin\n",
+  "notes": "Primary execution binding only. Cross-platform verification must record its own environment rather than assert this binary identity."
+}
